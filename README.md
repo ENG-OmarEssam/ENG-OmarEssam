@@ -3,7 +3,7 @@
 </p>
  
 <p align="center">
-  <a href="https://github.com/ENG-OmarEssam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0077B5&center=true&vCenter=true&width=640&lines=Communications+%26+Electronics+Engineering+Student;Aspiring+Data+Engineer;AI+%2F+ML+Practitioner;Networks+%7C+Linux+%7C+DevOps" alt="Typing SVG"/></a>
+  <a href="https://github.com/ENG-OmarEssam"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0077B5&center=true&vCenter=true&width=640&lines=Communications+%26+Electronics+Engineering;Aspiring+Data+Engineer;AI+%2F+ML+Practitioner;Networks+%7C+Linux+%7C+DevOps" alt="Typing SVG"/></a>
 </p>
  
 <p align="center">
