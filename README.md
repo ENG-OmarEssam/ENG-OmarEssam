@@ -1,57 +1,18 @@
-# Hi there, I'm [Your Name] 👋
+# 💫 About Me:
+Communications & Electronics Engineering Student | Aspiring Data Engineer & AI/ML Practitioner<br>I bridge low-level engineering systems with modern data and artificial intelligence workflows—focusing on building reliable data pipelines, training practical ML/DL models, and applying signal, system, and network fundamentals to real-world problems.<br><br>🎓 Education: B.Sc. in Communications & Electronics Engineering<br>🎯 Core Focus: Data Engineering · Machine Learning & Deep Learning · Applied AI<br>🛠️ Hands-On Lab: Linux, Docker, SQL, Python, Virtualized & Networked Environments<br>🌱 Currently Exploring: Data pipelines for AI, model evaluation, and applied engineering systems
 
-### Communications & Electronics Engineering Student | Aspiring Data Engineer & AI/ML Practitioner
 
-I bridge low-level engineering systems with modern data and artificial intelligence workflows—focusing on building reliable data pipelines, training practical ML/DL models, and applying signal, system, and network fundamentals to real-world problems.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/omar-essam-a1baaa374) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omaressamabdallahh@gmail.com) 
 
-- 🎓 **Education:** B.Sc. in Communications & Electronics Engineering
-- 🎯 **Core Focus:** Data Engineering · Machine Learning & Deep Learning · Applied AI
-- 🛠️ **Hands-On Lab:** Linux, Docker, SQL, Python, Virtualized & Networked Environments
-- 🌱 **Currently Exploring:** Data pipelines for AI, model evaluation, and applied engineering systems
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Languages & Core Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### AI, Machine Learning & Data Engineering
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-### Systems, Cloud & Dev Tools
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ENG-OmarEssam&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ENG-OmarEssam&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ENG-OmarEssam&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=ENG-OmarEssam&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 📌 Featured Projects
-
-| Project | Domain | Summary | Key Tech |
-| :--- | :--- | :--- | :--- |
-| **[Project Name 1](#)** | Data Engineering | End-to-end data ingestion, cleaning, and transformation pipeline preparing datasets for downstream analytics and ML. | Python, SQL, ETL |
-| **[Project Name 2](#)** | AI / Machine Learning | Model development, feature engineering, and evaluation workflow addressing a practical prediction or classification task. | Python, NumPy, Pandas, ML |
-| **[Project Name 3](#)** | Communications & Systems | Simulation, signal/system analysis, or networking/embedded experiment with documented methodology and results. | C++ / Python / Lab Tools |
-
----
-
-## 📊 GitHub Activity & Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default" alt="GitHub Stats" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/your-profile](www.linkedin.com/in/omar-essam-a1baaa374)
-- **Email:** [your.email@example.com](omaressamabdallahh@gmail.com)
--
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
